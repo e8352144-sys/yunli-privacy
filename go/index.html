@@ -5,9 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>總機</title>
-<script>location.replace('https://claude.ai/code/routines/trig_01MVErMfmXnXAvkaxgM8PHfq');</script>
 </head>
-<body style="font-family:sans-serif;text-align:center;padding-top:40vh">
-<a href="https://claude.ai/code/routines/trig_01MVErMfmXnXAvkaxgM8PHfq">📞 前往總機</a>
+<body style="font-family:sans-serif;text-align:center;padding-top:35vh;font-size:20px">
+<p>📞 <span id="n">10</span> 秒後前往總機</p>
+<p><a id="go" href="https://claude.ai/code/routines/trig_01MVErMfmXnXAvkaxgM8PHfq" style="display:inline-block;padding:14px 28px;background:#222;color:#fff;border-radius:12px;text-decoration:none">立即前往</a></p>
+<script>
+var n = 10, el = document.getElementById('n');
+var t = setInterval(function () {
+  n -= 1; el.textContent = n;
+  if (n <= 0) { clearInterval(t); location.replace(document.getElementById('go').href); }
+}, 1000);
+</script>
 </body>
 </html>
